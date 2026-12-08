@@ -1,0 +1,16 @@
+{
+  "name": "legalease-ai",
+  "version": "1.0.0",
+  "description": "Full-stack AI-powered legal and government-scheme assistant for Indian citizens.",
+  "main": "index.js",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "install:backend": "npm --prefix backend install",
+    "install:frontend": "npm --prefix frontend install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

@@ -1,0 +1,59 @@
+# Dependency Review Configuration
+# This file configures the actions/dependency-review-action
+
+# Severity thresholds that will fail the review
+fail-on-severity: high
+
+# Allow specific vulnerabilities that are known and accepted
+allow-lists:
+  # Allow lodash prototype pollution in dev dependencies (used by build tools only)
+  - package: "lodash"
+    versions: [">=4.17.21"]
+    reason: "Used in build tools only, not in production code"
+
+  # Allow semver vulnerability in dev dependencies
+  - package: "semver"
+    versions: [">=7.5.0"]
+    reason: "Used in build tools only"
+
+  # Allow minimist vulnerability in dev dependencies
+  - package: "minimist"
+    versions: [">=1.2.8"]
+    reason: "Used in build tools only"
+
+# Ignore specific advisories by GHSA ID
+ignore-advisories:
+  - GHSA-xxxx-xxxx-xxxx  # Example: ignore specific advisory
+
+# License policy
+license-policy:
+  # Only allow these licenses
+  allowed-licenses:
+    - MIT
+    - Apache-2.0
+    - BSD-2-Clause
+    - BSD-3-Clause
+    - ISC
+    - CC0-1.0
+    - Unlicense
+    - WTFPL
+
+  # Deny these licenses
+  denied-licenses:
+    - GPL-3.0-only
+    - GPL-3.0-or-later
+    - AGPL-3.0-only
+    - AGPL-3.0-or-later
+    - LGPL-3.0-only
+    - LGPL-3.0-or-later
+
+# Scope of dependency review
+scope:
+  # Include production dependencies
+  include-production: true
+
+  # Include development dependencies
+  include-development: true
+
+  # Include optional dependencies
+  include-optional: true

@@ -1,0 +1,674 @@
+{
+  "app": {
+    "name": "LegalEase AI",
+    "tagline": "Understand Your Rights. Discover Your Benefits. Take the Next Step.",
+    "description": "LegalEase AI helps Indian citizens understand legal documents, find government schemes they qualify for, and get answers to legal questions – all in simple language and multiple Indian languages."
+  },
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "assistant": "AI Legal Assistant",
+    "documents": "Documents",
+    "schemes": "Government Schemes",
+    "eligibility": "Check Eligibility",
+    "profile": "Profile",
+    "help": "Help & Support",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Try Again",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "search": "Search",
+    "filter": "Filter",
+    "reset": "Reset",
+    "submit": "Submit",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "back": "Back",
+    "continue": "Continue",
+    "skip": "Skip",
+    "done": "Done",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK",
+    "required": "Required",
+    "optional": "Optional",
+    "select": "Select",
+    "selectOption": "Select an option",
+    "noResults": "No results found",
+    "noData": "No data available",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "copyToClipboard": "Copy to clipboard",
+    "download": "Download",
+    "upload": "Upload",
+    "refresh": "Refresh",
+    "clear": "Clear",
+    "apply": "Apply",
+    "remove": "Remove",
+    "add": "Add",
+    "create": "Create",
+    "update": "Update",
+    "viewDetails": "View Details",
+    "checkEligibility": "Check Eligibility",
+    "bookmark": "Save",
+    "bookmarked": "Saved",
+    "share": "Share",
+    "print": "Print",
+    "language": "Language",
+    "theme": "Theme",
+    "settings": "Settings",
+    "help": "Help",
+    "feedback": "Feedback",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact Us"
+  },
+  "home": {
+    "hero": {
+      "title": "Know Your Rights. Access Your Benefits.",
+      "subtitle": "India's first multilingual AI legal assistant for citizens. Get instant legal guidance, analyze documents, and discover government schemes you qualify for.",
+      "ctaPrimary": "Ask a Legal Question",
+      "ctaSecondary": "Explore Schemes",
+      "features": [
+        "AI Legal Chat",
+        "Document Analysis",
+        "Scheme Finder",
+        "Multilingual Support"
+      ]
+    },
+    "features": {
+      "title": "How LegalEase Helps You",
+      "subtitle": "Built for Indian citizens to access justice and entitlements",
+      "items": [
+        {
+          "title": "AI Legal Chat",
+          "description": "Ask questions like \"What are my rights if my employer doesn't pay me?\" and get simple, structured answers grounded in Indian law."
+        },
+        {
+          "title": "Document Analyzer",
+          "description": "Upload a PDF/DOCX/TXT (like a rental agreement) and get a plain-language summary with key clauses highlighted."
+        },
+        {
+          "title": "Scheme Finder",
+          "description": "Enter your age, state, income, etc. – and discover schemes you may qualify for from 50+ central & state programs."
+        },
+        {
+          "title": "Eligibility Checker",
+          "description": "See if you're eligible for a specific scheme with detailed reasons explained in plain language."
+        },
+        {
+          "title": "Voice Input",
+          "description": "Speak your question instead of typing – works in English, Hindi, and Telugu."
+        },
+        {
+          "title": "Multilingual",
+          "description": "Use the app in English, Hindi, or Telugu. All responses translated automatically."
+        }
+      ]
+    },
+    "howItWorks": {
+      "title": "How It Works",
+      "steps": [
+        {
+          "title": "Ask or Upload",
+          "description": "Type your legal question, speak it, or upload a document for analysis."
+        },
+        {
+          "title": "AI Processing",
+          "description": "Our AI (Google Gemini) analyzes your request with Indian legal context."
+        },
+        {
+          "title": "Knowledge Search",
+          "description": "If needed, the system searches our legal knowledge base for relevant statutes and schemes."
+        },
+        {
+          "title": "Clear Answer",
+          "description": "Get a structured, plain-language response with source citations and next steps."
+        }
+      ]
+    },
+    "stats": {
+      "schemes": "50+",
+      "schemesLabel": "Government Schemes",
+      "laws": "20+",
+      "lawsLabel": "Legal Acts Covered",
+      "languages": "3",
+      "languagesLabel": "Supported Languages",
+      "users": "10K+",
+      "usersLabel": "Citizens Helped"
+    },
+    "testimonials": {
+      "title": "Trusted by Citizens Across India",
+      "items": []
+    },
+    "cta": {
+      "title": "Ready to Understand Your Rights?",
+      "subtitle": "Join thousands of citizens using LegalEase AI for legal guidance and scheme discovery.",
+      "button": "Get Started Free"
+    },
+    "emergencyHelplines": {
+      "title": "Emergency Helplines",
+      "subtitle": "Save these numbers for urgent situations",
+      "items": [
+        { "name": "National Legal Aid", "number": "15100", "description": "Free legal assistance" },
+        { "name": "National Consumer Helpline", "number": "1915", "description": "Consumer complaints" },
+        { "name": "Cyber Crime Helpline", "number": "1930", "description": "Online fraud & cybercrime" },
+        { "name": "Women's Helpline", "number": "181", "description": "Domestic violence & abuse" },
+        { "name": "Senior Citizens Helpline", "number": "14567", "description": "Elder abuse & support" },
+        { "name": "Child Helpline", "number": "1098", "description": "Child protection" }
+      ]
+    },
+    "citizenGuides": {
+      "title": "Citizen Guides",
+      "subtitle": "Quick reference for common legal situations",
+      "guides": [
+        { "title": "Tenant Rights", "slug": "tenant-rights", "description": "Security deposits, eviction, repairs" },
+        { "title": "Consumer Complaints", "slug": "consumer-complaints", "description": "Defective products, refunds, e-commerce" },
+        { "title": "Workplace Rights", "slug": "workplace-rights", "description": "Unpaid wages, gratuity, termination" },
+        { "title": "Cyber Fraud Response", "slug": "cyber-fraud", "description": "UPI fraud, phishing, identity theft" },
+        { "title": "RTI Filing", "slug": "rti-filing", "description": "Right to Information applications" },
+        { "title": "Government Schemes", "slug": "government-schemes", "description": "Eligibility, application, documents" }
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Is LegalEase AI a substitute for a lawyer?",
+          "answer": "No. LegalEase AI provides educational legal information based on Indian statutes. For litigation, court representation, or complex legal matters, please consult a licensed advocate in your jurisdiction."
+        },
+        {
+          "question": "How accurate are the AI responses?",
+          "answer": "Our AI is trained on Indian legal statutes and uses retrieval-augmented generation (RAG) to cite relevant laws. However, laws change and interpretations vary. Always verify with official sources or a lawyer."
+        },
+        {
+          "question": "Is my data private?",
+          "answer": "Yes. Your conversations and documents are encrypted and stored securely. We don't share your data with third parties except as required for AI processing (Google Gemini API)."
+        },
+        {
+          "question": "Which languages are supported?",
+          "answer": "Currently English, Hindi, and Telugu. We're working on adding more Indian languages."
+        },
+        {
+          "question": "How do I check scheme eligibility?",
+          "answer": "Go to the Schemes page, fill in your profile (age, state, income, category, etc.), and click 'Get Recommendations'. You can also check eligibility for any specific scheme."
+        },
+        {
+          "question": "Can I upload scanned PDFs?",
+          "answer": "Yes! We support OCR for scanned documents and images (PNG, JPG, JPEG, TIFF, BMP, WebP). Text extraction works best with clear, legible scans."
+        }
+      ]
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Sign in to access your legal consultations and saved schemes",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "submit": "Sign In",
+      "noAccount": "Don't have an account?",
+      "registerLink": "Create one",
+      "googleLogin": "Continue with Google",
+      "divider": "or continue with",
+      "errors": {
+        "invalidCredentials": "Invalid email or password",
+        "emailRequired": "Email is required",
+        "passwordRequired": "Password is required",
+        "invalidEmail": "Please enter a valid email address"
+      }
+    },
+    "register": {
+      "title": "Create Account",
+      "subtitle": "Join LegalEase AI to get personalized legal guidance",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Your full name",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "you@example.com",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "At least 6 characters",
+      "confirmPasswordLabel": "Confirm Password",
+      "confirmPasswordPlaceholder": "Confirm your password",
+      "terms": "I agree to the",
+      "termsLink": "Terms of Service",
+      "and": "and",
+      "privacyLink": "Privacy Policy",
+      "submit": "Create Account",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Sign in",
+      "googleRegister": "Continue with Google",
+      "divider": "or continue with",
+      "errors": {
+        "nameRequired": "Name is required",
+        "emailRequired": "Email is required",
+        "invalidEmail": "Please enter a valid email address",
+        "passwordRequired": "Password is required",
+        "passwordTooShort": "Password must be at least 6 characters",
+        "passwordsMismatch": "Passwords do not match",
+        "termsRequired": "You must accept the terms and privacy policy",
+        "emailExists": "An account with this email already exists"
+      }
+    },
+    "forgotPassword": {
+      "title": "Reset Password",
+      "subtitle": "Enter your email and we'll send you a reset link",
+      "emailLabel": "Email Address",
+      "submit": "Send Reset Link",
+      "backToLogin": "Back to login",
+      "success": "If an account exists, a reset link has been sent."
+    },
+    "resetPassword": {
+      "title": "Set New Password",
+      "subtitle": "Enter your new password below",
+      "passwordLabel": "New Password",
+      "confirmPasswordLabel": "Confirm Password",
+      "submit": "Reset Password",
+      "success": "Password reset successful. You can now sign in.",
+      "errors": {
+        "invalidToken": "Invalid or expired reset link",
+        "passwordTooShort": "Password must be at least 6 characters",
+        "passwordsMismatch": "Passwords do not match"
+      }
+    },
+    "profile": {
+      "title": "My Profile",
+      "personalInfo": "Personal Information",
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "state": "State",
+      "age": "Age",
+      "occupation": "Occupation",
+      "income": "Annual Income (₹)",
+      "education": "Education",
+      "category": "Social Category",
+      "gender": "Gender",
+      "isFarmer": "Farmer",
+      "isStudent": "Student",
+      "isRural": "Rural Resident",
+      "isDisability": "Person with Disability",
+      "isBelowPovertyLine": "Below Poverty Line (BPL)",
+      "preferences": "Preferences",
+      "language": "Preferred Language",
+      "theme": "Theme",
+      "notifications": "Notifications",
+      "saveChanges": "Save Changes",
+      "saved": "Changes saved successfully!",
+      "security": "Security",
+      "changePassword": "Change Password",
+      "currentPassword": "Current Password",
+      "newPassword": "New Password",
+      "confirmNewPassword": "Confirm New Password",
+      "updatePassword": "Update Password",
+      "dangerZone": "Danger Zone",
+      "deleteAccount": "Delete Account",
+      "deleteWarning": "This action cannot be undone. All your data will be permanently deleted.",
+      "confirmDelete": "Type DELETE to confirm"
+    }
+  },
+  "chat": {
+    "title": "AI Legal Assistant",
+    "subtitle": "Ask any legal question grounded in Indian law",
+    "placeholder": "Ask a legal question or cite an issue...",
+    "send": "Send",
+    "voiceInput": "Voice Input",
+    "listening": "Listening...",
+    "stopListening": "Stop Listening",
+    "newChat": "New Consultation",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "sources": "Verified References",
+    "disclaimer": "LegalEase AI provides educational legal assistance under Indian law and does not replace counsel from a licensed advocate.",
+    "processing": "Analyzing legal precedents & statutes...",
+    "suggestedPrompts": [
+      "What are my basic rights as a residential tenant in India?",
+      "How do I dispute an incorrect charge under Consumer Protection Act?",
+      "What are the rules for gratuity payment after leaving a job?",
+      "What should I do immediately if I face an online financial scam?"
+    ],
+    "emptyState": {
+      "title": "What legal question can we answer?",
+      "subtitle": "Our AI analyzes constitutional rights, civil procedure, consumer law, and government welfare schemes to provide accurate legal guidance."
+    },
+    "sidebar": {
+      "title": "Previous Consultations",
+      "empty": "No previous consultations",
+      "collapse": "Collapse sidebar",
+      "expand": "Expand consultations list"
+    },
+    "errors": {
+      "sendFailed": "Failed to send message. Please try again.",
+      "loadFailed": "Failed to load conversations.",
+      "deleteFailed": "Failed to delete conversation.",
+      "voiceNotSupported": "Voice input is not supported by your browser.",
+      "voiceFailed": "Voice capture failed. Please check microphone permissions."
+    }
+  },
+  "documents": {
+    "title": "Document Analyzer",
+    "subtitle": "Upload legal documents for AI-powered analysis and plain-language summaries",
+    "upload": {
+      "title": "Upload Document",
+      "dragDrop": "Drag and drop a file here, or click to browse",
+      "formats": "Supported formats: PDF, DOCX, TXT, PNG, JPG, JPEG, TIFF, BMP, WebP",
+      "maxSize": "Maximum file size: 10MB",
+      "selectFile": "Select File",
+      "analyzing": "Analyzing document...",
+      "analyze": "Analyze Document"
+    },
+    "list": {
+      "title": "Your Documents",
+      "empty": "No documents uploaded yet",
+      "uploadFirst": "Upload your first document to get started",
+      "columns": {
+        "name": "File Name",
+        "type": "Type",
+        "date": "Uploaded",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "statuses": {
+        "processing": "Processing",
+        "processed": "Analyzed",
+        "failed": "Failed"
+      }
+    },
+    "detail": {
+      "title": "Document Analysis",
+      "summary": "AI Summary",
+      "keyTerms": "Key Terms & Clauses",
+      "financialTerms": "Financial Terms",
+      "dates": "Important Dates",
+      "parties": "Parties Involved",
+      "risks": "Risk Assessment",
+      "recommendations": "Recommendations",
+      "originalText": "Extracted Text",
+      "downloadOriginal": "Download Original",
+      "delete": "Delete Document",
+      "confirmDelete": "Are you sure you want to delete this document? This action cannot be undone."
+    },
+    "errors": {
+      "uploadFailed": "Failed to upload document. Please try again.",
+      "analysisFailed": "Failed to analyze document. Please try again.",
+      "unsupportedFormat": "Unsupported file format. Please upload PDF, DOCX, TXT, or image files.",
+      "fileTooLarge": "File size exceeds the 10MB limit.",
+      "noText": "No readable text could be extracted. Please ensure the document is not empty or an image-only scan.",
+      "deleteFailed": "Failed to delete document."
+    }
+  },
+  "schemes": {
+    "title": "Government Schemes & Entitlements",
+    "subtitle": "Explore verified central and state welfare initiatives, subsidies, and citizen rights matching your profile.",
+    "search": {
+      "placeholder": "Search schemes...",
+      "state": "Select State",
+      "category": "Select Category",
+      "allStates": "All States",
+      "allCategories": "All Categories",
+      "search": "Search",
+      "reset": "Reset"
+    },
+    "recommendations": {
+      "title": "Get Personalized Recommendations",
+      "subtitle": "Fill your profile once to get evaluated across all central & state welfare programs",
+      "age": "Age",
+      "state": "State",
+      "occupation": "Occupation",
+      "income": "Annual Income (₹)",
+      "education": "Education",
+      "category": "Social Category",
+      "gender": "Gender",
+      "isFarmer": "Farmer",
+      "isStudent": "Student",
+      "isRural": "Rural Resident",
+      "isDisability": "Person with Disability",
+      "isBelowPovertyLine": "Below Poverty Line (BPL)",
+      "getRecommendations": "Get Recommendations",
+      "results": "Recommendations",
+      "matchPercentage": "Match",
+      "status": {
+        "directlyEligible": "Directly Eligible",
+        "potentiallyEligible": "Potentially Eligible",
+        "partialMatch": "Partial Match",
+        "potentiallyIneligible": "Potentially Ineligible"
+      }
+    },
+    "card": {
+      "viewDetails": "View Details",
+      "checkEligibility": "Check Eligibility",
+      "bookmark": "Save",
+      "bookmarked": "Saved",
+      "category": "Category",
+      "state": "State",
+      "ministry": "Ministry",
+      "financialBenefit": "Financial Benefit",
+      "helpline": "Helpline"
+    },
+    "detail": {
+      "title": "Scheme Details",
+      "description": "Description",
+      "eligibility": "Eligibility Criteria",
+      "benefits": "Benefits",
+      "documents": "Required Documents",
+      "process": "Application Process",
+      "officialWebsite": "Official Website",
+      "financialBenefit": "Financial Benefit",
+      "helpline": "Helpline",
+      "tags": "Tags",
+      "lastVerified": "Last Verified",
+      "checkEligibility": "Check My Eligibility",
+      "bookmark": "Save Scheme",
+      "bookmarked": "Saved"
+    },
+    "eligibility": {
+      "title": "Scheme Eligibility Evaluation",
+      "eligible": "Eligible",
+      "notEligible": "Not Eligible",
+      "criteria": "Eligibility Criteria",
+      "passed": "Passed",
+      "failed": "Failed",
+      "note": "Note",
+      "requiredDocuments": "Required Documents",
+      "applicationProcess": "Application Process",
+      "financialBenefit": "Financial Benefit",
+      "officialUrl": "Official Website",
+      "helpline": "Helpline",
+      "viewDetails": "View Full Details",
+      "tryAgain": "Try Again"
+    },
+    "categories": {
+      "legalAid": "Legal Aid",
+      "agriculture": "Agriculture",
+      "healthcare": "Healthcare",
+      "business": "MSME & Business",
+      "education": "Education",
+      "womenChild": "Women & Child",
+      "housing": "Housing & Urban",
+      "seniorCitizens": "Senior Citizens",
+      "minorityTribal": "Minority & Tribal",
+      "youthEmployment": "Youth & Employment"
+    },
+    "errors": {
+      "loadFailed": "Failed to load schemes.",
+      "recommendFailed": "Failed to fetch recommendations.",
+      "eligibilityFailed": "Failed to check eligibility.",
+      "bookmarkFailed": "Failed to save scheme."
+    }
+  },
+  "eligibility": {
+    "title": "Multi-Scheme Eligibility Checker",
+    "subtitle": "Check your eligibility across all government schemes at once",
+    "profile": "Your Profile",
+    "results": "Eligibility Results",
+    "filters": {
+      "all": "All Schemes",
+      "eligible": "Eligible",
+      "partial": "Partial Match",
+      "ineligible": "Ineligible"
+    },
+    "stats": {
+      "total": "Total Schemes",
+      "eligible": "Eligible",
+      "partial": "Partial Match",
+      "ineligible": "Ineligible"
+    }
+  },
+  "help": {
+    "title": "Help & Support",
+    "subtitle": "Find answers to common questions or contact our support team",
+    "sections": {
+      "gettingStarted": "Getting Started",
+      "features": "Features",
+      "account": "Account & Billing",
+      "privacy": "Privacy & Security",
+      "technical": "Technical Issues"
+    },
+    "contact": {
+      "title": "Contact Support",
+      "subtitle": "Can't find what you're looking for? We're here to help.",
+      "name": "Your Name",
+      "email": "Email Address",
+      "category": "Category",
+      "message": "Message",
+      "submit": "Submit Request",
+      "success": "Your request has been submitted. We'll get back to you within 24 hours.",
+      "categories": [
+        { "value": "general", "label": "General Inquiry" },
+        { "value": "technical", "label": "Technical Issue" },
+        { "value": "legal", "label": "Legal Content Question" },
+        { "value": "schemes", "label": "Scheme Data Correction" },
+        { "value": "privacy", "label": "Privacy Concern" },
+        { "value": "feedback", "label": "Feedback / Suggestion" },
+        { "value": "other", "label": "Other" }
+      ]
+    },
+    "feedback": {
+      "title": "Send Feedback",
+      "subtitle": "Help us improve LegalEase AI",
+      "rating": "How would you rate your experience?",
+      "comment": "Your feedback (optional)",
+      "submit": "Submit Feedback",
+      "success": "Thank you for your feedback!"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "general": {
+      "title": "General",
+      "language": "Language",
+      "theme": "Theme",
+      "themeOptions": {
+        "light": "Light",
+        "dark": "Dark",
+        "system": "System Default"
+      },
+      "notifications": "Notifications",
+      "emailNotifications": "Email Notifications",
+      "pushNotifications": "Push Notifications"
+    },
+    "account": {
+      "title": "Account",
+      "profile": "Profile Information",
+      "security": "Security",
+      "connectedAccounts": "Connected Accounts",
+      "googleConnected": "Connected with Google",
+      "disconnectGoogle": "Disconnect Google"
+    },
+    "data": {
+      "title": "Data & Privacy",
+      "exportData": "Export My Data",
+      "deleteAccount": "Delete Account",
+      "dataPolicy": "Data Retention Policy"
+    },
+    "about": {
+      "title": "About",
+      "version": "Version",
+      "build": "Build",
+      "license": "License",
+      "acknowledgments": "Acknowledgments"
+    }
+  },
+  "footer": {
+    "tagline": "Empowering Indian citizens with legal knowledge",
+    "links": {
+      "product": "Product",
+      "features": "Features",
+      "pricing": "Pricing",
+      "changelog": "Changelog",
+      "roadmap": "Roadmap"
+    },
+    "company": "Company",
+    "about": "About Us",
+    "careers": "Careers",
+    "blog": "Blog",
+    "press": "Press",
+    "contact": "Contact",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookiePolicy": "Cookie Policy",
+    "social": "Follow Us",
+    "copyright": "© 2024 LegalEase AI. All rights reserved.",
+    "disclaimer": "LegalEase AI provides educational legal information and does not constitute legal advice. Consult a licensed advocate for legal matters."
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "Network error. Please check your connection.",
+    "unauthorized": "Please sign in to continue.",
+    "forbidden": "You don't have permission to access this resource.",
+    "notFound": "The requested resource was not found.",
+    "serverError": "Server error. Please try again later.",
+    "validation": "Please check your input and try again.",
+    "rateLimited": "Too many requests. Please wait a moment and try again.",
+    "maintenance": "We're currently performing maintenance. Please check back soon."
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Please enter a valid email address",
+    "minLength": "Must be at least {{min}} characters",
+    "maxLength": "Must be no more than {{max}} characters",
+    "pattern": "Invalid format",
+    "number": "Must be a valid number",
+    "integer": "Must be a whole number",
+    "positive": "Must be a positive number",
+    "min": "Must be at least {{min}}",
+    "max": "Must be no more than {{max}}",
+    "match": "Values do not match",
+    "mongoId": "Invalid identifier format"
+  },
+  "accessibility": {
+    "skipToContent": "Skip to main content",
+    "skipToNavigation": "Skip to navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "loading": "Loading content",
+    "error": "Error loading content",
+    "expand": "Expand",
+    "collapse": "Collapse",
+    "selected": "Selected",
+    "deselected": "Deselected",
+    "required": "Required field",
+    "optional": "Optional field",
+    "invalid": "Invalid input",
+    "valid": "Valid input",
+    "alert": "Alert",
+    "dialog": "Dialog",
+    "tab": "Tab",
+    "tabpanel": "Tab panel"
+  }
+}
